@@ -54,8 +54,8 @@ AI 코딩 에이전트의 작업 순서를 잡아 주는 규칙 플러그인이�
 
 - Claude Code: `/plugin marketplace add clonamic/plugin` 후 `/plugin install clonamic-harness@clonamic`
 - Codex: `codex plugin marketplace add clonamic/plugin` 후 `codex plugin add clonamic-harness@clonamic`
-- Grok: `grok plugin install https://github.com/clonamic/plugin#clonamic-harness --trust`
-- Antigravity: `git clone --depth 1 https://github.com/clonamic/plugin /tmp/clonamic-plugin && agy plugin install /tmp/clonamic-plugin/clonamic-harness`
+- Grok: `grok plugin install https://github.com/clonamic/harness-v1 --trust`
+- Antigravity: `git clone --depth 1 https://github.com/clonamic/harness-v1 /tmp/harness-v1 && agy plugin install /tmp/harness-v1`
 
 규칙을 항상 켜려면 이 폴더의 `AGENTS.md`를 `~/.clonamic/AGENTS.md`로 복사하고 도구에 연결한다.
 
@@ -81,3 +81,4 @@ AI 코딩 에이전트의 작업 순서를 잡아 주는 규칙 플러그인이�
 - v2.4.0: 명세서에 항목별 방법과 이유 추가
 - v2.5.0: 명세서에 변경 흐름과 영향 범위 추가, 개인 지침 파일 추가
 - v2.6.0: Antigravity 지원, 개인 지침 경로 제거(확장 방법만 안내), 최소 변경 참고 문서 제거
+- v2.6.1: 저장소를 clonamic/harness-v1로 옮김
