@@ -1,0 +1,20 @@
+{
+  "name": "clonamic-harness-v1",
+  "interface": {
+    "displayName": "clonamic harness v1"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-harness",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -52,8 +52,8 @@ AI 코딩 에이전트의 작업 순서를 잡아 주는 규칙 플러그인이�
 
 ## 사용법
 
-- Claude Code: `/plugin marketplace add clonamic/plugin` 후 `/plugin install clonamic-harness@clonamic`
-- Codex: `codex plugin marketplace add clonamic/plugin` 후 `codex plugin add clonamic-harness@clonamic`
+- Claude Code: `/plugin marketplace add clonamic/harness-v1` 후 `/plugin install clonamic-harness@clonamic-harness-v1`
+- Codex: `codex plugin marketplace add clonamic/harness-v1` 후 `codex plugin add clonamic-harness@clonamic-harness-v1`
 - Grok: `grok plugin install https://github.com/clonamic/harness-v1 --trust`
 - Antigravity: `git clone --depth 1 https://github.com/clonamic/harness-v1 /tmp/harness-v1 && agy plugin install /tmp/harness-v1`
 
