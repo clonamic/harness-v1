@@ -31,6 +31,10 @@ test/
 .codex/
 .cursor/
 .grok/
+.gemini/
+.opencode/
+CLAUDE.local.md
+GEMINI.md
 Docs/
 
 # local data and archives
@@ -41,3 +45,7 @@ Docs/
 *.zip
 *.bak
 secrets*
+
+# the shipped rules are the product itself
+# clonamic-git: publish AGENTS.md
+# clonamic-git: publish rules/AGENTS.md
